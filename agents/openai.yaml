@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文陪读"
+  short_description: "先规划精读、跳读和回看顺序，再从实际问题、原图和手算一步步讲到公式"
+  default_prompt: "请用 $paper-tutor 结合我的基础判断这篇论文怎么读，告诉我从哪张图开始、哪些公式先跳过，再按六步法直接带我上第一课。"
